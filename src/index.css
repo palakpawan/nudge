@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #14532D;
+  --color-brand-hover: #166534;
+  --color-brand-light: #F0FDF4;
+  --color-bg-cream: #FDFBF7;
+  --color-text-charcoal: #292524;
+  
+  --color-status-overdue: #1F2937;
+  --color-status-urgent: #DC2626;
+  --color-status-upcoming: #D97706;
+  --color-status-safe: #5C7A1E;
+  
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #FDFBF7;
+  color: #292524;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Custom scrollbar to keep premium vibe */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E7E5E4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D6D3D1;
+}

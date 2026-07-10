@@ -1,0 +1,6 @@
+{
+  "name": "Nudge",
+  "description": "A personal deadline tracker for documents, bills, exams, and renewals with color-coded urgencies, a monthly calendar, and Google Calendar reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
